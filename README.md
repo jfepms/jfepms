@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:64759d,50:826092,100:e39986&height=220&section=header&text=Jo%C3%A3o%20Pedro&fontSize=64&fontColor=efe9e4&fontAlignY=36&desc=Web%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="João Pedro · Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:64759d,50:826092,100:e39986&height=220&section=header&text=Jo%C3%A3o%20Pedro&fontSize=64&fontColor=efe9e4&fontAlignY=36&desc=Web%20Developer&descSize=20&descAlignY=58" width="100%" alt="João Pedro · Web Developer" />
 
 <a href="https://www.jjdev.dev">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=E39986&center=true&vCenter=true&width=520&lines=Transformo+ideias+em+sites+e+aplica%C3%A7%C3%B5es;C%C3%B3digo+limpo+%2B+design+marcante;Do+primeiro+rascunho+ao+deploy" alt="Transformo ideias em sites e aplicações" />
