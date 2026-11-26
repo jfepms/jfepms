@@ -31,7 +31,7 @@ export default joaoPedro;
 ```
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,gsap,threejs,git,vercel&theme=dark&perline=10" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,threejs,git,vercel&theme=dark&perline=9" alt="Tecnologias" />
 </div>
 
 ```bash
