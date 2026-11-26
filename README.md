@@ -34,32 +34,4 @@ export default joaoPedro;
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,threejs,git,vercel&theme=dark&perline=9" alt="Tecnologias" />
 </div>
 
-```bash
-$ ls ~/projetos
-
-portfolio/        # fundo em WebGL, animações em GSAP e rolagem suave
-educaesporte/     # site de um projeto social de esporte (Next.js)
-vice-links/       # página de links com cartão holográfico
-```
-
-<p align="center">
-  <a href="https://www.jjdev.dev"><code>portfolio →</code></a>&nbsp;&nbsp;
-  <a href="https://www.goldecristo.com"><code>educaesporte →</code></a>&nbsp;&nbsp;
-  <a href="https://github.com/jfepms/joao-pedro-links"><code>vice-links →</code></a>
-</p>
-
-```bash
-$ ./contato.sh
-
-portfolio   →  jjdev.dev
-instagram   →  @jfepms
-links       →  joao-pedro-links.vercel.app
-```
-
-<p align="center">
-  <a href="https://www.jjdev.dev"><code>jjdev.dev</code></a>&nbsp;&nbsp;
-  <a href="https://instagram.com/jfepms"><code>@jfepms</code></a>&nbsp;&nbsp;
-  <a href="https://joao-pedro-links.vercel.app"><code>links</code></a>
-</p>
-
 <!-- COBRINHA -->
